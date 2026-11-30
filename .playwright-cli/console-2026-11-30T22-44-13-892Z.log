@@ -1,0 +1,4 @@
+[     181ms] ReferenceError: NIGHT_START is not defined
+    at stageShot (http://127.0.0.1:8080/src/shots.js:93:18)
+    at runShot (http://127.0.0.1:8080/src/main.js:49:17)
+    at http://127.0.0.1:8080/src/main.js:196:11
