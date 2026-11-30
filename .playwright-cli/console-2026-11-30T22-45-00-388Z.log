@@ -1,7 +1,0 @@
-[     249ms] TypeError: state.canAfford is not a function
-    at http://127.0.0.1:8080/src/render.js:469:28
-    at Array.forEach (<anonymous>)
-    at drawCraftPanel (http://127.0.0.1:8080/src/render.js:467:10)
-    at drawHud (http://127.0.0.1:8080/src/render.js:454:20)
-    at Object.draw (http://127.0.0.1:8080/src/render.js:534:5)
-    at paint (http://127.0.0.1:8080/src/main.js:52:14)
